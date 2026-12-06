@@ -9,11 +9,12 @@ slug: ostatni
 
 - **E-mail** — viz [email.md](email.md). Hlavní kanál.
 - **GitHub** — viz [github.md](github.md). Kód a issues.
+- **LinkedIn** — [daniel-hromada-65565934b](https://www.linkedin.com/in/daniel-hromada-65565934b/).
+  Kdysi jsem ho smazal, teď jsem zpátky. Připoj se klidně, odpověď ale
+  rychleji najdeš na e-mailu.
 
 ## Kde nejsem
 
-- **LinkedIn** — mám tam profil, ale aktivně to neřeším. Pokud mě tam
-  najdeš, klidně připoj — odpověď ale rychleji najdeš na e-mailu.
 - **Twitter / X, Mastodon, Bluesky** — ne.
 - **Instagram, TikTok** — ne.
 - **Discord, Slack** — jen pracovní, ne pro veřejnost.

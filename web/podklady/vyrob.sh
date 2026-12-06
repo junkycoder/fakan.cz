@@ -32,6 +32,7 @@ printf '%s\r\n' \
   'URL:https://fakan.cz' \
   'item1.URL:https://indigostudio.cz' \
   'item1.X-ABLabel:Indigo Studio' \
+  'X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/daniel-hromada-65565934b/' \
   'END:VCARD' > "$out/daniel-hromada.vcf"
 
 ls -l "$out"
